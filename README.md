@@ -1,6 +1,6 @@
 # Awesome Hadoop with stars
 
-A curated list of amazingly awesome Hadoop and Hadoop ecosystem resources. Inspired by [Awesome PHP](https://github.com/ziadoz/awesome-php) ⭐ 32,809 | 🐛 86 | 📅 2026-10-30, [Awesome Python](https://github.com/vinta/awesome-python) ⭐ 335,770 | 🐛 20 | 🌐 Python | 📅 2026-11-17 and [Awesome Sysadmin](https://github.com/kahun/awesome-sysadmin) ⭐ 24,365 | 🐛 275 | 📅 2024-03-26
+A curated list of amazingly awesome Hadoop and Hadoop ecosystem resources. Inspired by [Awesome PHP](https://github.com/ziadoz/awesome-php) ⭐ 32,808 | 🐛 86 | 📅 2026-10-30, [Awesome Python](https://github.com/vinta/awesome-python) ⭐ 335,948 | 🐛 21 | 🌐 Python | 📅 2026-11-17 and [Awesome Sysadmin](https://github.com/kahun/awesome-sysadmin) ⭐ 24,365 | 🐛 275 | 📅 2024-03-26
 
 * [Awesome Hadoop](#awesome-hadoop)
   * [Hadoop](#hadoop)
@@ -30,9 +30,9 @@ A curated list of amazingly awesome Hadoop and Hadoop ecosystem resources. Inspi
 
 ## Hadoop
 
-* [mrjob](https://github.com/Yelp/mrjob/) ⭐ 2,611 | 🐛 217 | 🌐 Python | 📅 2026-04-02 - mrjob is a Python 2.5+ package that helps you write and run Hadoop Streaming jobs.
-* [Elasticsearch Hadoop](https://github.com/elastic/elasticsearch-hadoop) ⭐ 1,967 | 🐛 141 | 🌐 Java | 📅 2026-11-19 - Elasticsearch real-time search and analytics natively integrated with Hadoop. Supports Map/Reduce, Cascading, Apache Hive and Apache Pig.
-* [Genie](https://github.com/Netflix/genie) ⭐ 1,767 | 🐛 20 | 🌐 Java | 📅 2026-11-17 - Genie provides REST-ful APIs to run Hadoop, Hive and Pig jobs, and to manage multiple Hadoop resources and perform job submissions across them.
+* [mrjob](https://github.com/Yelp/mrjob/) ⭐ 2,610 | 🐛 217 | 🌐 Python | 📅 2026-04-02 - mrjob is a Python 2.5+ package that helps you write and run Hadoop Streaming jobs.
+* [Elasticsearch Hadoop](https://github.com/elastic/elasticsearch-hadoop) ⭐ 1,966 | 🐛 139 | 🌐 Java | 📅 2026-11-19 - Elasticsearch real-time search and analytics natively integrated with Hadoop. Supports Map/Reduce, Cascading, Apache Hive and Apache Pig.
+* [Genie](https://github.com/Netflix/genie) ⭐ 1,766 | 🐛 20 | 🌐 Java | 📅 2026-11-17 - Genie provides REST-ful APIs to run Hadoop, Hive and Pig jobs, and to manage multiple Hadoop resources and perform job submissions across them.
 * [hadoopy](https://github.com/bwhite/hadoopy) ⭐ 243 | 🐛 56 | 🌐 C | 📅 2016-01-08 - Python MapReduce library written in Cython.
 * [hdfs-du](https://github.com/twitter/hdfs-du) ⚠️ Archived - HDFS-DU is an interactive visualization of the Hadoop distributed file system.
 * [Crunch](https://github.com/jondot/crunch) ⭐ 212 | 🐛 1 | 🌐 Go | 📅 2014-11-19 - Go-based toolkit for ETL and feature extraction on Hadoop
@@ -56,7 +56,7 @@ A curated list of amazingly awesome Hadoop and Hadoop ecosystem resources. Inspi
 
 *Next Generation Databases mostly addressing some of the points: being non-relational, distributed, open-source and horizontally scalable.*
 
-* [happybase](https://github.com/wbolster/happybase) ⭐ 608 | 🐛 32 | 🌐 Python | 📅 2026-09-28 - A developer-friendly Python library to interact with Apache HBase.
+* [happybase](https://github.com/wbolster/happybase) ⭐ 607 | 🐛 32 | 🌐 Python | 📅 2026-09-28 - A developer-friendly Python library to interact with Apache HBase.
 * [hindex](https://github.com/Huawei-Hadoop/hindex) ⭐ 589 | 🐛 28 | 🌐 Java | 📅 2017-05-18 - Secondary Index for HBase
 * [Hannibal](https://github.com/sentric/hannibal) ⭐ 172 | 🐛 9 | 🌐 Ruby | 📅 2017-12-22 - Hannibal is tool to help monitor and maintain HBase-Clusters that are configured for manual splitting.
 * [Haeinsa](https://github.com/VCNC/haeinsa) ⭐ 160 | 🐛 19 | 🌐 Java | 📅 2017-02-28 - Haeinsa is linearly scalable multi-row, multi-table transaction library for HBase
@@ -82,7 +82,7 @@ A curated list of amazingly awesome Hadoop and Hadoop ecosystem resources. Inspi
 
 ## Data Management
 
-* [Confluent Schema registry for Kafka](https://github.com/confluentinc/schema-registry) ⭐ 2,474 | 🐛 376 | 🌐 Java | 📅 2026-11-19 - Schema Registry provides a serving layer for your metadata. It provides a RESTful interface for storing and retrieving Avro schemas.
+* [Confluent Schema registry for Kafka](https://github.com/confluentinc/schema-registry) ⭐ 2,473 | 🐛 378 | 🌐 Java | 📅 2026-11-20 - Schema Registry provides a serving layer for your metadata. It provides a RESTful interface for storing and retrieving Avro schemas.
 * [Hortonworks Schema Registry](https://github.com/hortonworks/registry) ⚠️ Archived - Schema Registry is a framework to build metadata repositories.
 * [Apache Calcite](http://calcite.apache.org/) - A Dynamic Data Management Framework
 * [Apache Atlas](http://atlas.incubator.apache.org/) - Metadata tagging & lineage capture suppoting complex business data taxonomies
@@ -94,12 +94,12 @@ A curated list of amazingly awesome Hadoop and Hadoop ecosystem resources. Inspi
 * [Azkaban](http://azkaban.github.io/)
 * [Apache Falcon](http://falcon.apache.org/) - Data management and processing platform
 * [Apache NiFi](http://nifi.apache.org/) - A dataflow system
-* [Apache AirFlow](https://github.com/apache/incubator-airflow) ⭐ 47,540 | 🐛 1,939 | 🌐 Python | 📅 2026-11-19 - Airflow is a workflow automation and scheduling system that can be used to author and manage data pipelines
+* [Apache AirFlow](https://github.com/apache/incubator-airflow) ⭐ 47,569 | 🐛 1,936 | 🌐 Python | 📅 2026-11-20 - Airflow is a workflow automation and scheduling system that can be used to author and manage data pipelines
 * [Luigi](http://luigi.readthedocs.org/en/latest/) - Python package that helps you build complex pipelines of batch jobs
 
 ## Data Ingestion and Integration
 
-* [Gobblin from LinkedIn](https://github.com/linkedin/gobblin) ⭐ 2,271 | 🐛 142 | 🌐 Java | 📅 2026-10-15 - Universal data ingestion framework for Hadoop
+* [Gobblin from LinkedIn](https://github.com/linkedin/gobblin) ⭐ 2,270 | 🐛 142 | 🌐 Java | 📅 2026-10-15 - Universal data ingestion framework for Hadoop
 * [Suro](https://github.com/Netflix/suro) ⚠️ Archived - Netflix's distributed Data Pipeline
 * [Apache Flume](http://flume.apache.org) - Apache Flume
 * [Apache Sqoop](http://sqoop.apache.org) - Apache Sqoop
@@ -119,7 +119,7 @@ A curated list of amazingly awesome Hadoop and Hadoop ecosystem resources. Inspi
 ## Libraries and Tools
 
 * [hdfs - A native go client for HDFS](https://github.com/colinmarc/hdfs) ⭐ 1,402 | 🐛 56 | 🌐 Go | 📅 2025-01-22
-* [Elephant Bird](https://github.com/twitter/elephant-bird) ⭐ 1,134 | 🐛 87 | 🌐 Java | 📅 2023-04-10 - Twitter's collection of LZO and Protocol Buffer-related Hadoop, Pig, Hive, and HBase code.
+* [Elephant Bird](https://github.com/twitter/elephant-bird) ⭐ 1,133 | 🐛 87 | 🌐 Java | 📅 2023-04-10 - Twitter's collection of LZO and Protocol Buffer-related Hadoop, Pig, Hive, and HBase code.
 * [Schema Registry UI](https://github.com/Landoop/schema-registry-ui) ⭐ 425 | 🐛 40 | 🌐 JavaScript | 📅 2024-02-13 - Web tool for the Confluent Schema Registry in order to create / view / search / evolve / view history & configure Avro schemas of your Kafka cluster.
 * [Kite Software Development Kit](http://kitesdk.org/) - A set of libraries, tools, examples, and documentation
 * [gohadoop](https://github.com/hortonworks/gohadoop) - Native go clients for Apache Hadoop YARN.
@@ -168,7 +168,7 @@ A curated list of amazingly awesome Hadoop and Hadoop ecosystem resources. Inspi
 
 * [ElasticSearch](https://www.elastic.co/)
 * [Apache Solr](http://lucene.apache.org/solr/) - Apache Solr is an open source search platform built upon a Java library called Lucene.
-* [Banana](https://github.com/LucidWorks/banana) ⭐ 673 | 🐛 113 | 🌐 JavaScript | 📅 2026-11-10 - Kibana port for Apache Solr
+* [Banana](https://github.com/LucidWorks/banana) ⭐ 673 | 🐛 115 | 🌐 JavaScript | 📅 2026-11-19 - Kibana port for Apache Solr
 
 ## Search Engine Framework
 
@@ -202,7 +202,7 @@ A curated list of amazingly awesome Hadoop and Hadoop ecosystem resources. Inspi
 
 * Hive Plugins
 * UDF
-  * <https://github.com/twitter/elephant-bird> ⭐ 1,134 | 🐛 87 | 🌐 Java | 📅 2023-04-10 - Twitter
+  * <https://github.com/twitter/elephant-bird> ⭐ 1,133 | 🐛 87 | 🌐 Java | 📅 2023-04-10 - Twitter
   * <https://github.com/livingsocial/HiveSwarm> ⭐ 102 | 🐛 3 | 🌐 Java | 📅 2016-05-02
   * <https://github.com/ThinkBigAnalytics/Hive-Extensions-from-Think-Big-Analytics> ⭐ 16 | 🐛 2 | 🌐 Java | 📅 2014-08-19
   * <https://github.com/edwardcapriolo/hive_cassandra_udfs> ⭐ 11 | 🐛 0 | 🌐 Java | 📅 2012-03-30
@@ -215,7 +215,7 @@ A curated list of amazingly awesome Hadoop and Hadoop ecosystem resources. Inspi
   * <https://github.com/balshor/gdata-storagehandler> ⭐ 14 | 🐛 0 | 🌐 Java | 📅 2011-08-19
   * <https://github.com/bfemiano/accumulo-hive-storage-manager> ⭐ 13 | 🐛 6 | 🌐 Java | 📅 2023-04-15
 * Libraries and tools
-  * [PyHive](https://github.com/dropbox/PyHive) ⭐ 1,693 | 🐛 222 | 🌐 Python | 📅 2026-04-13 - Python interface to Hive and Presto
+  * [PyHive](https://github.com/dropbox/PyHive) ⭐ 1,692 | 🐛 222 | 🌐 Python | 📅 2026-04-13 - Python interface to Hive and Presto
   * [HiveRunner](https://github.com/klarna/HiveRunner) ⭐ 262 | 🐛 1 | 🌐 Java | 📅 2025-01-06 - An Open Source unit test framework for hadoop hive queries based on JUnit4
   * [shib](https://github.com/tagomoris/shib) ⭐ 199 | 🐛 8 | 🌐 JavaScript | 📅 2016-12-28 - WebUI for query engines: Hive and Presto
   * <https://github.com/forward3d/rbhive> ⭐ 98 | 🐛 24 | 🌐 Ruby | 📅 2021-04-29
@@ -275,8 +275,8 @@ Various resources, such as books, websites and articles.
 
 # Other Awesome Lists
 
-Other amazingly awesome lists can be found in the [awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness) ⭐ 33,798 | 🐛 67 | 🌐 Ruby | 📅 2024-06-02 and [awesome](https://github.com/sindresorhus/awesome) ⭐ 539,208 | 🐛 104 | 📅 2026-09-02 list.
+Other amazingly awesome lists can be found in the [awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness) ⭐ 33,800 | 🐛 67 | 🌐 Ruby | 📅 2024-06-02 and [awesome](https://github.com/sindresorhus/awesome) ⭐ 539,689 | 🐛 103 | 📅 2026-09-02 list.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-19._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-20._
