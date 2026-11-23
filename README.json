@@ -272,8 +272,8 @@
             "id": 27790789,
             "language": "Java",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-22T08:40:46Z",
-            "open_issues": 375,
+            "last_commit": "2026-11-23T08:11:25Z",
+            "open_issues": 379,
             "owner": "confluentinc",
             "repo": "schema-registry",
             "stars": 2473,
@@ -1325,7 +1325,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-22T08:42:30.804Z",
+    "last_updated": "2026-11-23T09:40:16.230Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of amazingly awesome Hadoop and Hadoop ecosystem resources",
