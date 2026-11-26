@@ -272,8 +272,8 @@
             "id": 27790789,
             "language": "Java",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-25T09:16:06Z",
-            "open_issues": 381,
+            "last_commit": "2026-11-26T09:47:40Z",
+            "open_issues": 379,
             "owner": "confluentinc",
             "repo": "schema-registry",
             "stars": 2475,
@@ -636,7 +636,7 @@
             "open_issues": 384,
             "owner": "brianfrankcooper",
             "repo": "YCSB",
-            "stars": 5237,
+            "stars": 5238,
             "topics": []
           },
           "first_seen": "2026-08-28T13:19:45.115Z"
@@ -1325,7 +1325,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-25T10:21:29.260Z",
+    "last_updated": "2026-11-26T09:59:02.761Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of amazingly awesome Hadoop and Hadoop ecosystem resources",
