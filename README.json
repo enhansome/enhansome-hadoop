@@ -272,11 +272,11 @@
             "id": 27790789,
             "language": "Java",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T08:14:20Z",
+            "last_commit": "2026-11-29T07:53:00Z",
             "open_issues": 381,
             "owner": "confluentinc",
             "repo": "schema-registry",
-            "stars": 2474,
+            "stars": 2473,
             "topics": [
               "avro",
               "avro-schema",
@@ -1325,7 +1325,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T09:21:35.739Z",
+    "last_updated": "2026-11-29T09:19:08.222Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of amazingly awesome Hadoop and Hadoop ecosystem resources",
