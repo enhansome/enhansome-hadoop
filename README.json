@@ -61,7 +61,7 @@
             "open_issues": 17,
             "owner": "Netflix",
             "repo": "genie",
-            "stars": 1768,
+            "stars": 1769,
             "topics": [
               "big-data",
               "bigdata",
@@ -272,8 +272,8 @@
             "id": 27790789,
             "language": "Java",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T17:38:29Z",
-            "open_issues": 379,
+            "last_commit": "2026-12-02T23:12:35Z",
+            "open_issues": 378,
             "owner": "confluentinc",
             "repo": "schema-registry",
             "stars": 2473,
@@ -502,20 +502,32 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "A native go client for HDFS",
-            "homepage": null,
+            "description": "Native Go client and CLI for HDFS — no JVM or Hadoop install required. Kerberos, delegation tokens, encryption, snapshots. Works with Hadoop 2.2.x–3.x.",
+            "homepage": "https://pkg.go.dev/github.com/colinmarc/hdfs/v2",
             "id": 24957315,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-12-01T14:04:51Z",
-            "open_issues": 18,
+            "last_commit": "2026-12-02T12:52:16Z",
+            "open_issues": 0,
             "owner": "wgzhao",
             "repo": "hdfs",
-            "stars": 1404,
+            "stars": 1408,
             "topics": [
+              "big-data",
+              "cli",
+              "command-line-tool",
               "commandline",
+              "distributed-file-system",
               "go",
-              "hdfs"
+              "golang",
+              "hadoop",
+              "hadoop-client",
+              "hdfs",
+              "hdfs-cli",
+              "hdfs-client",
+              "kerberos",
+              "protobuf",
+              "storage"
             ]
           },
           "first_seen": "2026-08-28T13:19:45.115Z"
@@ -636,7 +648,7 @@
             "open_issues": 384,
             "owner": "brianfrankcooper",
             "repo": "YCSB",
-            "stars": 5239,
+            "stars": 5242,
             "topics": []
           },
           "first_seen": "2026-08-28T13:19:45.115Z"
@@ -1325,7 +1337,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T18:02:07.073Z",
+    "last_updated": "2026-12-02T23:18:12.558Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of amazingly awesome Hadoop and Hadoop ecosystem resources",
